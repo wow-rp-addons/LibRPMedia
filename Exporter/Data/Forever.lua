@@ -1,7 +1,7 @@
 return {
     build = {
-        bkey = "25822068f8fce8b21bc714e7e3210481",
-        version = "1.60.1.70374",
+        bkey = "7a16decda3672d84db0d34d0784fda98",
+        version = "1.60.1.71139",
     },
     icons = {
         {
@@ -248491,7 +248491,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_6.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_6.ogg",
             time = 63.333333,
         },
         {
@@ -248500,7 +248500,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_4_h",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_4_h.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_4_h.ogg",
             time = 86.43873,
         },
         {
@@ -248509,7 +248509,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_4_a",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_4_a.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_4_a.ogg",
             time = 9.063492,
         },
         {
@@ -248518,7 +248518,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_02",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_2.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_2.ogg",
             time = 64.5,
         },
         {
@@ -248527,7 +248527,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_1_h",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_1_h.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_1_h.ogg",
             time = 51.854603,
         },
         {
@@ -248536,7 +248536,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_1_a",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_1_a.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_1_a.ogg",
             time = 11.128345,
         },
         {
@@ -248545,7 +248545,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_03",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_3.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_3.ogg",
             time = 172.508435,
         },
         {
@@ -248554,7 +248554,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_5_h",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_5_h.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_5_h.ogg",
             time = 93.219864,
         },
         {
@@ -248563,7 +248563,7 @@ return {
             name = {
                 "mus_82_mechagonjukebox_5_a",
             },
-            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_5_a.mp3",
+            path = "sound/music/battleforazeroth/mus_82_mechagonjukebox_5_a.ogg",
             time = 8.458776,
         },
         {
@@ -248842,7 +248842,7 @@ return {
             name = {
                 "mus_mx_cov_seatoftheprimus",
             },
-            path = "sound/music/shadowlands/mus_mx_cov_seatoftheprimus_01.mp3",
+            path = "sound/music/shadowlands/mus_mx_cov_seatoftheprimus_01.ogg",
             time = 181,
         },
         {

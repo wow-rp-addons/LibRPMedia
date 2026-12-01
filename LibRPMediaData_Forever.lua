@@ -5,8 +5,8 @@
 --
 -- This file is licensed under the terms expressed in the LICENSE file.
 --
--- Client Version: 1.60.1.70374
--- Build Config: 25822068f8fce8b21bc714e7e3210481
+-- Client Version: 1.60.1.71139
+-- Build Config: 7a16decda3672d84db0d34d0784fda98
 -- Icon count: 30550
 -- Music count: 970
 
